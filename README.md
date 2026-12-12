@@ -1,6 +1,4 @@
-# RelMLLM
-
-Code for **Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models**.
+# 【AAAI 2027】RelMLLM——Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models
 
 Paired RGB/TIR grounding and VQA, with **relation-guided GSPO training** and SFT warm-up.
 
