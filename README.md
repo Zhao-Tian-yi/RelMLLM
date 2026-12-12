@@ -1,6 +1,6 @@
 # 【AAAI 2027】RelMLLM——Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models
 
-Tianyi Zhao, Qihao Xu, Jiawen Xi, Duanni Meng, Bo Zhao, Maoxun Yuan, Xingxing Wei, Bo Li
+Tianyi Zhao, Qihao Xu, Jiawen Xi, Duanni Meng, Bo Zhao, Maoxun Yuan<sup>&#42;</sup>, Xingxing Wei<sup>&#42;</sup>, Bo Li<br><sup>&#42;</sup> Corresponding authors.
 
 [Paper (arXiv)](https://arxiv.org/abs/2611.19493) · [RelMLLM-4B weights](https://huggingface.co/tyy1850819840/RelMLLM-4B) · [RelMLLM-8B weights](https://huggingface.co/tyy1850819840/RelMLLM-8B) · [Evaluation data](DATASETS.md)
 
@@ -62,7 +62,7 @@ Scores are percentages. Grounding accuracy counts predictions with box IoU ≥ 0
 
 | Benchmark | What to prepare |
 |---|---|
-| [RGBT-GroundBench](DATASETS.md#rgbt-groundbench) | A grounding JSON manifest for the 10,124 test queries across FLIR, M3FD, and MFAD. The exact conversion from the upstream release to the paper manifest is still unverified. |
+| [RGBT-GroundBench](DATASETS.md#rgbt-groundbench) | A grounding JSON manifest for the 10,124 test queries across FLIR, M3FD, and MFAD. The exact conversion from the upstream release to the paper manifest is still unverified. [Zhao et al., ECCV 2026](https://doi.org/10.1007/978-3-032-37422-6_24) |
 | [Degraded-1K](DATASETS.md#degraded-1k) | The release contains 1,000 grounding queries, 1,910 original image files, and 1,334 degraded image files. Submit the Hugging Face access form, run `hf auth login` with the same account, and extract all six archives before building the manifest. [Dataset on Hugging Face](https://huggingface.co/datasets/tyy1850819840/RelMLLM-Degraded-1K) |
 | [RGB-Th-Bench](DATASETS.md#rgb-th-bench) | The extracted benchmark directory containing `questions.json` files for 1,856 questions. |
 | [DV-1K-Balanced](DATASETS.md#dv-1k-balanced) | The original DV-500 plus 500 TIR-category questions held out from RelMLLM training. Both images are supplied for each question. Combine the public selector with upstream DualVision annotations and images to build the JSONL. [TIR-500 selector](https://huggingface.co/datasets/tyy1850819840/RelMLLM-DV-TIR-500) |
@@ -96,6 +96,8 @@ Run the repository tests with `python -m unittest discover -s tests -v`. For age
 
 ## Citation
 
+### RelMLLM
+
 ```bibtex
 @inproceedings{zhao2027relmllm,
   title     = {Beyond Paired Inputs: Learning to Leverage {RGB-T} Cross-Modal Relations in Multimodal Large Language Models},
@@ -103,6 +105,21 @@ Run the repository tests with `python -m unittest discover -s tests -v`. For age
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027},
   url       = {https://arxiv.org/abs/2611.19493}
+}
+```
+
+### RGBT-GroundBench
+
+If you use the RGBT-GroundBench dataset or evaluation protocol, please cite the benchmark paper. [ECCV 2026 proceedings](https://doi.org/10.1007/978-3-032-37422-6_24)
+
+```bibtex
+@inproceedings{zhao2026rgbtgroundbench,
+  title     = {{RGBT-GroundBench}: Visual Grounding Beyond {RGB} in Complex Real-World Scenarios},
+  author    = {Zhao, Tianyi and Xi, Jiawen and Xiao, Linhui and Li, Junnan and Yang, Xue and Yuan, Maoxun and Wei, Xingxing},
+  booktitle = {Computer Vision -- ECCV 2026},
+  year      = {2026},
+  pages     = {429--447},
+  doi       = {10.1007/978-3-032-37422-6_24}
 }
 ```
 
